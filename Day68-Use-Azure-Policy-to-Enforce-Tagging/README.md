@@ -209,12 +209,12 @@ The following screenshots show the work I completed during this exercise.
 
 | No. | Screenshot | What it shows |
 |---|---|---|
-| 01 | `01-Custom-Tagging-Policy-Definitions.png` | Both custom policy definitions |
-| 02 | `02-Modify-Policy-Assignment.png` | Modify policy assignment and scope |
-| 03 | `03-Tag-Contributor-Permissions.png` | Managed identity and Tag Contributor role |
-| 04 | `04-Remediation-Task.png` | Remediation task details |
-| 05 | `05-Modify-Policy-Compliance.png` | Both resources showing Compliant |
-| 06 | `06-Deny-Policy-Validation.png` | Deny policy blocking an untagged resource |
+| 01 | [01-Custom-Tagging-Policy-Definitions.png](screenshots/01-Custom-Tagging-Policy-Definitions.png) | Both custom policy definitions |
+| 02 | [02-Modify-Policy-Assignment.png](screenshots/02-Modify-Policy-Assignment.png) | Modify policy assignment and scope |
+| 03 | [03-Tag-Contributor-Permissions.png](screenshots/03-Tag-Contributor-Permissions.png) | Managed identity and Tag Contributor role |
+| 04 | [04-Remediation-Task.png](screenshots/04-Remediation-Task.png) | Remediation task details |
+| 05 | [05-Modify-Policy-Compliance.png](screenshots/05-Modify-Policy-Compliance.png) | Both resources showing Compliant |
+| 06 | [06-Deny-Policy-Validation.png](screenshots/06-Deny-Policy-Validation.png) | Deny policy blocking an untagged resource |
 
 ## What I Learned
 
